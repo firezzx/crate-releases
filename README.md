@@ -1,8 +1,8 @@
-# Crate — instaladores
+# BUQLE — instaladores
 
-Acá se publican las versiones de Crate para Windows.
+Acá se publican las versiones de BUQLE para Windows.
 
-**Bajar Crate:** https://github.com/firezzx/crate-releases/releases/latest/download/Crate-Setup.exe
+**Bajar BUQLE:** https://github.com/firezzx/buqle/releases/latest/download/BUQLE-Setup.exe
 
 - **Primera vez:** bajalo con el link de arriba e instalalo.
 - **Si ya tenés una versión vieja:** instalá el nuevo encima, sin desinstalar nada. Tu música, análisis y datos quedan igual.
