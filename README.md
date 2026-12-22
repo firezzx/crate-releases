@@ -11,3 +11,10 @@ Acá se publican las versiones de BUQLE para Windows.
 Si Windows muestra "Windows protegió tu PC", tocá "Más información" → "Ejecutar de todas formas".
 
 Este repositorio solo tiene los instaladores; el código no está acá.
+
+
+---
+
+© 2026 Juan Arroyo. Todos los derechos reservados.
+
+BUQLE es gratis, pero no es de código abierto. No se puede copiar, modificar, vender ni publicar en otro sitio. Para compartirla, pasá el link de esta página.
